@@ -1,0 +1,16 @@
+{
+  "ttsBaseUrl": "http://localhost:50000",
+  "comfyMainPy": "D:/ComfyUI/ComfyUI/main.py",
+  "comfyWorkDir": "D:/ComfyUI/ComfyUI",
+  "comfyWorkflow": "workflow.json",
+  "onebotWsUrl": "ws://localhost:3001",
+  "comfyPythonPath": "D:/ComfyUI/python/python.exe",
+  "lmsApiUrl": "http://localhost:1234/v1/chat/completions",
+  "ownerQQ": "YOUR_OWNER_QQ",
+  "ttsSpeaker": "default",
+  "dshLifeDir": "YOUR_DSH_LIFE_DATA_DIR",
+  "activeModel8B": "qwen3-vl-8b-instruct",
+  "awayModel30B": "qwen3-vl-30b-a3b-instruct",
+  "awayIdleMinutes": 5,
+  "gpuLayers": "max"
+}

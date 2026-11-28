@@ -1,0 +1,6 @@
+config.json
+data/
+logs/
+qzone_pics/
+*.bak
+node_modules/
