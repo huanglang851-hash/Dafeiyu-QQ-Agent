@@ -1,6 +1,11 @@
+> **⚖️ 版权与使用边界声明（必读）**
+> - **品牌与原创署名**：**RJ汐灵™ · TideSoul Studio** 由 **我不叫RJ**（GitHub: `huanglang851-hash`）独立研发并首发开源，**Copyright © 2026 我不叫RJ 保留所有权利**。
+> - **许可限制**：本仓库（v1.9.06 社区存档版）采用 **署名-非商业性使用-相同方式共享（CC BY-NC-SA 4.0）** 协议。**欢迎个人玩家自由二次开发与深度魔改，但任何修改、二次分发或架构借鉴必须显著保留原作者「我不叫RJ」及「RJ汐灵™ · TideSoul Studio」署名，且严禁未经书面授权用于任何商业售卖、付费定制或闭源商业产品。**
+> - **商业版区别**：企业级与全功能桌面端 **《RJ汐灵™ · TideSoul Studio V2.0》** 已转向完全闭源独立演进，如需商业授权请联系作者 **我不叫RJ**。
+
 # Dafeiyu-QQ-Agent · 双核轻量多模态 QQ 智能体框架
 
-[![License: MIT](https://shields.io)](./LICENSE) [![Node.js](https://shields.io)]() [![OneBot](https://shields.io)]() [![VRAM Safe](https://shields.io)]()
+[![License: CC BY-NC-SA 4.0](https://shields.io)](./LICENSE) [![Node.js](https://shields.io)]() [![OneBot](https://shields.io)]() [![VRAM Safe](https://shields.io)]()
 
 > **致全网开发者与折腾党**：本项目 **100% 免费开源（MIT 协议）**，零隐藏加密、零硬编码绑定。欢迎任何开发者 Fork、魔改、拆解，用这套底层代码去嫁接你自己的角色、工作流或生态插件，创造属于你自己的数字生命！
 
@@ -113,6 +118,6 @@ flowchart TB
 
 ## 🤝 致谢与生态兼容声明
 
-- **独立开源架构**：本项目为独立编写的本地大小模型多模态桥接框架，代码基于 MIT 协议开源。
+- **独立开源架构**：本项目为独立编写的本地大小模型多模态桥接框架，代码采用非商业性使用协议（CC BY-NC-SA 4.0）开源，欢迎个人玩家二次魔改，严禁未授权商用。
 - **生态互操作性致谢**：感谢 [NapCatQQ](https://github.com)、[LM Studio](https://lmstudio.ai)、[CosyVoice](https://github.com) 以及本地桌面宠生态（如 DSH 生活模块）提供的标准本地接口联动能力。
 - **版权与合规说明**：本仓库仅包含原创桥接调度逻辑与文档，**不包含任何第三方闭源插件源码、商业立绘图片或参考音频素材**。请使用者自行配置合法的本地模型与个人原创/获授权角色素材。
